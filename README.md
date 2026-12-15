@@ -1,4 +1,4 @@
-# Hello, wurld!
+# Hello, world!
 
 A simple, responsive website. No dependencies or build step.
 
