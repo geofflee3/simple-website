@@ -13,10 +13,20 @@
         display: grid;
         place-items: center;
         padding: 2rem;
-        background: #f7f7f2;
-        color: #202820;
+        background:
+          radial-gradient(circle at 15% 20%, #ffd6e8 0, transparent 45%),
+          radial-gradient(circle at 85% 25%, #c9f0ff 0, transparent 45%),
+          radial-gradient(circle at 50% 90%, #fff3b0 0, transparent 50%),
+          linear-gradient(135deg, #fde2ff, #d9f7e8);
+        color: #2a1f3d;
         font-family: system-ui, sans-serif;
         text-align: center;
+      }
+      main {
+        padding: clamp(1.5rem, 5vw, 3rem) clamp(1.5rem, 6vw, 4rem);
+        border-radius: 1.5rem;
+        background: rgb(255 255 255 / 0.7);
+        box-shadow: 0 1rem 3rem rgb(124 58 237 / 0.18);
       }
       h1 {
         margin: 0;
@@ -24,8 +34,17 @@
         font-weight: 650;
         letter-spacing: -0.06em;
         line-height: 1.1;
+        color: #c026d3;
       }
-      p { margin: 1.25rem 0 0; color: #536153; font-size: 1.125rem; }
+      @supports ((-webkit-background-clip: text) or (background-clip: text)) {
+        h1 {
+          background: linear-gradient(90deg, #e11d48, #ea580c, #a16207, #15803d, #2563eb, #9333ea);
+          -webkit-background-clip: text;
+          background-clip: text;
+          color: transparent;
+        }
+      }
+      p { margin: 1.25rem 0 0; color: #5b3f8c; font-size: 1.125rem; }
     </style>
   </head>
   <body>
